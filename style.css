@@ -1,0 +1,19 @@
+html, body, .app-shell { height: 100%; margin: 0; font-family: Inter, Avenir, Helvetica, Arial, sans-serif; color: #172033; }
+.app-shell { display: grid; grid-template-columns: minmax(320px, 390px) 1fr; background: #f7f9fc; }
+.panel { z-index: 2; padding: 24px; background: rgba(255,255,255,.94); box-shadow: 0 18px 48px rgba(27,39,71,.18); overflow: auto; }
+.eyebrow { margin: 0 0 8px; color: #5b6d91; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; font-weight: 800; }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); line-height: .95; }
+.subtitle { color: #4d5e7d; line-height: 1.45; }
+.map { height: 100%; min-height: 520px; }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px 0; }
+.metric { border: 1px solid #dbe3f1; border-radius: 16px; padding: 12px; background: #fff; }
+.metric strong { display: block; font-size: 24px; }
+.metric span { color: #687794; font-size: 12px; }
+.controls { display: grid; gap: 12px; margin: 16px 0; }
+label { font-size: 12px; color: #566681; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+select, input, button { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #cdd8eb; border-radius: 12px; background: white; font: inherit; }
+button { cursor: pointer; background: #195bdb; color: white; border: 0; font-weight: 800; }
+.insight { margin-top: 16px; padding: 14px; border-radius: 16px; background: #eef5ff; color: #233a61; line-height: 1.45; }
+.esri-popup__main-container { border-radius: 14px; }
+@media (max-width: 800px) { .app-shell { grid-template-columns: 1fr; grid-template-rows: auto 1fr; } .panel { max-height: 48vh; } }
+
